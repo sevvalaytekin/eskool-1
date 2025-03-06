@@ -74,3 +74,83 @@
   }
 
   /* MA-27 Hero Section ---Finish--- */
+
+
+  @media (max-width: 768px) {
+    .hero__wrapper {
+      height: auto;
+      padding: 50px 20px;
+      text-align: center;
+    }
+  
+    .hero__wrapper .container {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .hero__wrapper .container .left__images img {
+      max-width: 100%;
+      height: auto;
+      margin-bottom: 20px;
+    }
+  
+    .hero__wrapper .container .right__content {
+      max-width: 100%;
+    }
+  
+    .hero__wrapper .container .right__content .hero__title {
+      font-size: 36px;
+      line-height: 45px;
+    }
+  
+    .hero__wrapper .container .right__content .hero__title .hero_title_text {
+      font-size: 36px;
+      line-height: 45px;
+    }
+  
+    .hero__wrapper .container .right__content .hero__text {
+      font-size: 16px;
+      line-height: 24px;
+      max-width: 100%;
+    }
+  
+    .hero__wrapper .container .right__content .hero__btn {
+      display: block;
+      width: 100%;
+      padding: 15px 0;
+      font-size: 18px;
+    }
+  }
+
+
+  @media(max-width:1536px){
+    
+    .hero__wrapper .container .left__images img {
+      width: 100%;
+      max-width: 800px;
+      height: auto;
+    }
+    .hero__wrapper .container .right__content {
+      max-width: 700px;
+      width: 100%;
+      margin-left: 50px;
+    }
+
+    .hero__wrapper .container .right__content .hero__title {
+      font-size: clamp(30px, 4vw, 58px);
+      line-height: clamp(42px, 5vw, 70px);
+      
+    }
+
+    .hero__wrapper .container .right__content .hero__title .hero_title_text {
+      font-size: clamp(30px, 4vw, 58px);
+      line-height: clamp(42px, 5vw, 70px);
+    }
+    .hero__wrapper .container .right__content .hero__text {
+      font-size: clamp(16px, 2vw, 18px);
+      line-height: clamp(24px, 3vw, 30px);
+      max-width: 382px;
+      margin-top:30px;
+      margin-bottom: 50px;
+    }
+  }
