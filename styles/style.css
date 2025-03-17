@@ -1,5 +1,51 @@
-* {
-    padding: 0;
+body {
+    font-family: "Syne", sans-serif;
+    background-color: #fff;
+    color: #333;
+    text-align: center;
     margin: 0;
-    box-sizing: border-box;
+    padding: 0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 50px auto;
+    text-align: left;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.benefits {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.benefit-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    border-left: 2px solid #000;
+    padding-left: 15px;
+    max-width: 30%;
+}
+
+.number {
+    font-size: 96px;
+    font-weight: bold;
+    color: #ff6b35;
+}
+
+.content h3 {
+    font-size: 18px;
+    margin: 0;
+}
+
+.content p {
+    font-size: 14px;
+    margin-top: 5px;
+    color: #666;
 }
