@@ -1,11 +1,26 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
 body {
     font-family: "Syne", sans-serif;
     background-color: #fff;
     color: #333;
     text-align: center;
-    margin: 0;
-    padding: 0;
+   
 }
+
+
+.poppins-thin {
+    font-family: "Poppins", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+  }
+
+
 
 .container {
     max-width: 1000px;
@@ -13,10 +28,7 @@ body {
     text-align: left;
 }
 
-h2 {
-    font-size: 24px;
-    font-weight: bold;
-}
+
 
 .benefits {
     display: flex;
@@ -39,13 +51,26 @@ h2 {
     color: #ff6b35;
 }
 
-.content h3 {
-    font-size: 18px;
-    margin: 0;
-}
+
 
 .content p {
     font-size: 14px;
     margin-top: 5px;
     color: #666;
+}
+
+
+@media (max-width: 768px) {
+    .benefits {
+        flex-direction: column;
+        align-items: center;
+    }
+    .benefit {
+        border-right: none;
+        border-bottom: 2px solid #ddd;
+        width: 100%;
+    }
+    .benefit:last-child {
+        border-bottom: none;
+    }
 }
