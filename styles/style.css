@@ -3,3 +3,76 @@
     margin: 0;
     box-sizing: border-box;
 }
+
+
+@media (max-width: 1540px) {
+  .about__wrapper .container .text__content .top__content .main__title {
+    font-size: 38px;
+    line-height: 110%;
+  }
+
+  .about__wrapper .container .text__content {
+    padding: 50px 80px;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .images__vector .right__vector {
+    right: 0;
+    position: absolute;
+  }
+
+  .about__wrapper .container .text__content .about__style .about__title {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 992px) {
+  .left__vector,
+  .right__vector {
+    display: none;
+  }
+
+  .about__wrapper .container .text__content {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+  .about__wrapper .container .text__content .top__content .main__title {
+    font-size: 26px;
+  }
+  .about__wrapper .container .text__content .top__content .about__btn {
+    max-width: 100%;
+  }
+  .about__wrapper .container .text__content hr {
+    width: 100%;
+  }
+}
+@media (max-width: 556px) {
+  .about__wrapper .container .text__content {
+    gap: 40px;
+    text-align: left;
+    padding: 40px 20px;
+    align-items: flex-start;
+  }
+
+  .about__wrapper .container .text__content .top__content {
+    max-width: 100%;
+    text-align: left;
+  }
+  .card__2 .card__2__graphic img {
+    max-width: 100%;
+  }
+
+  .card__3 .card__content .card__person img {
+    max-width: 100%;
+  }
+  .card__3 .card__3__graphic img {
+    max-width: 100%;
+  }
+
+  .card__3 .card__content .card-btn__3 {
+    bottom: 70px;
+  }
+}
