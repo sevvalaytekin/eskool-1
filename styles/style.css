@@ -2,8 +2,7 @@
     padding: 0;
     margin: 0;
     box-sizing: border-box;
-    list-style: none;
-    text-decoration: none;
+    
 }
 
 
@@ -23,10 +22,10 @@
   background-color: #282828;
   display: flex;
   flex-direction: column;
-  gap: 30px;
+
   padding: 0 120px;
   gap: 119px;
-  height: 100vh;
+  
   padding-block: 100px;
   height: auto;
 }
