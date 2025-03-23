@@ -522,7 +522,7 @@
 .about__wrapper {
   width: 100%;
   position: relative;
-  height: 909px;
+  height: auto;
 }
 
 .images__vector {
