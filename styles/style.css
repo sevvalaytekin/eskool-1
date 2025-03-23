@@ -581,7 +581,7 @@
 .about__wrapper .container .text__content .top__content {
   display: flex;
   flex-direction: column;
-  
+
   max-width: 1047px;
   width: 100%;
   gap: 30px;
@@ -599,7 +599,7 @@
 .about__wrapper .container .text__content .top__content .about__btn {
   padding: 20px 19px 20px 25px;
   max-width: 190px;
-  
+
   border-radius: 50px;
   border: 1px solid #282828;
   display: flex;
