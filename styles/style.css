@@ -3,3 +3,200 @@
     margin: 0;
     box-sizing: border-box;
 }
+ 
+.expert-coaching-section {
+    width: 100%;
+    background: linear-gradient(35%#E9E9E9 ,65% #ffff);
+  }
+.expert-coaching-container {
+    max-width: 90%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+  }
+.expert-top-container {
+    max-width: 1700px;
+    display: flex;
+    justify-content: space-between;
+  
+  
+  }
+
+.label-content {
+    display: flex;
+    gap: 10px;
+    color:#8D8D8D;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: "Poppins",sans-serif;
+  }
+
+.top-text-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  
+  
+  }
+
+.top-text-content h2 {
+    width: 789px;
+    height: 108px;
+    font-family: 'Syne', sans-serif;
+    font-weight: 400;
+    font-size: 45px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+
+.top-text-content p {
+    width: 789px;
+    height: 32px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 30px;
+    letter-spacing: 0%;
+}
+.top-text-content button {
+    border: 1px solid #000000;
+    border-radius: 50px;
+    padding: 20px 19px 20px 25px;
+    color:#282828;
+    width: 190px;
+    height: 70px;
+    gap: 10px;
+    font-family: 'Poppins', sans-serif; 
+    font-weight: 500; 
+    font-size: 20px; 
+    cursor: pointer;
+  }
+  
+  
+  .green-box3 {
+    width: 1px;
+   background-color: #282828;
+    height: 300px;
+    margin-top: 50px;
+  }
+
+
+
+  
+
+  .yellow-container {
+    display: flex; /* Flexbox kullanarak öğeleri yatayda hizala */
+    gap: 20px; /* Öğeler arasına boşluk bırak */
+    align-items: flex-start; /* Öğeleri üstten hizala */
+    justify-content: space-between; /* Öğeler arasında eşit boşluk bırak */
+    
+  }
+ 
+  .line {
+    width: 473px;
+    height: 1.5px;
+    background-color: #282828;
+    display: block;
+    margin: 10px 0;
+  }
+  
+  /* Icon ve paragrafı yan yana hizalamak */
+  .icon-text {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    margin-top: 15px;
+  }
+
+  
+  
+  /* Paragraf için stiller */
+  .icon-text p {
+
+    width: 410px;
+    height: 90px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    margin-top:0px;
+  }
+  
+
+  .yellow-image img {
+    width: 400px; /* Görselin genişliğini ayarlayabilirsiniz */
+    height: auto; /* Görselin orantısını koruyarak yüksekliğini ayarlayın */
+  }
+
+
+
+
+
+  /* Purple Container */
+/* Purple Container */
+.purple-container {
+    padding: 40px;
+    display: flex;
+    flex-direction: column; /* Kartları alt alta düzenliyoruz */
+    gap: 20px; /* Kartlar arasında boşluk */
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* Cards Wrapper for Each Row */
+  .cards-wrapper {
+    display: flex;
+    gap: 20px; /* Kartlar arasındaki boşluk */
+    justify-content: space-between; /* Kartlar arasındaki boşlukları eşit şekilde paylaştır */
+  }
+  
+  /* Card */
+  .card {
+    width: 100%; /* Kartın genişliği %100 olacak şekilde ayarlandı */
+    display: flex;
+    flex-direction: row; /* Görseli ve metni yan yana hizala */
+    gap: 15px; /* Görsel ile metin arasında boşluk */
+    background-color: #f9f9f9; /* Arka plan rengi */
+    padding: 20px;
+    border-radius: 8px; /* Köşeleri yuvarlat */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Hafif gölge */
+  }
+  
+  /* Card Image */
+  .card img {
+    width: 80px;
+    height: 80px;
+    margin-right: 15px;
+  }
+  
+  /* Card Content (Başlık ve Paragraf) */
+  .card div {
+    display: flex;
+    flex-direction: column; /* Başlık ve paragrafı alt alta hizala */
+    justify-content: center; /* Yatayda ortala */
+    gap: 10px; /* Başlık ve paragraf arasında boşluk */
+  }
+  
+  /* Card Heading (Başlık) */
+  .card h3 {
+    width: 243px;
+    height: 36px;
+    font-family: 'Syne', sans-serif;
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  
+  /* Card Paragraph */
+  .card p {
+    width: 342px;
+    height: 90px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 30px;
+    letter-spacing: 0%;
+  }
