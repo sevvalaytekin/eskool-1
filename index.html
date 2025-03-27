@@ -29,20 +29,34 @@
 
       <header class="header__wrapper">
         <div class="header__logo">
-          <img src="images/header/logo.svg" alt="Logo">
-          <img src="images/header/title.svg" alt="Eskool">
+            <img class="logo__img" src="images/header/logo.svg" alt="Logo">
+            <img class="title__logo" src="images/header/title.svg" alt="Eskool">
         </div>
         <nav class="navbar">
           <img src="images/header/navbar__img.svg" alt="">
-          <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="">Course</a></li>
-            <li><a href="#">Podcast</a></li>
-            <a class="contact__btn" href="#">Contact Now</a>
-          </ul>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Course</a></li>
+                <li><a href="#">Podcast</a></li>
+                <li><a class="contact__btn" href="#">Contact Now</a></li>
+            </ul>
         </nav>
-      </header>
+        
+        <input type="checkbox" id="menu-checkbox" class="menu-checkbox">
+        <label for="menu-checkbox" class="menu-toggle">MENU</label>
+        
+        <div class="side-menu">
+            <label for="menu-checkbox" class="side-menu-close">&times;</label>
+            <ul class="side-menu-list">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Course</a></li>
+                <li><a href="#">Podcast</a></li>
+                <li><a href="#" class="side-menu-contact">Contact Now</a></li>
+            </ul>
+        </div>
+    </header>
 
       <div class="container">
         <div class="left__images">
