@@ -98,7 +98,7 @@
   
   @media(max-width: 1200px) {
     .event-info-title {
-      font-size: var(--font-xxxl);
+      font-size: 26px;
     }
   
     .date-day {
@@ -157,7 +157,7 @@
   @media (max-width: 576px) {
     .event-button{
       width: 100%;
-      justify-content: center;
+      
     }
   }
   
