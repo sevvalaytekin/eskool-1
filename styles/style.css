@@ -3,3 +3,162 @@
     margin: 0;
     box-sizing: border-box;
 }
+
+/* Event Schedule Section Start */
+.events-schedule-section {
+    padding: 90px 20px;
+  }
+  .events-schedule-container {
+    max-width: 1440px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  .event-schedule {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: fit-content;
+  }
+  .event-schedule-title {
+    font-family: "Poppins",sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    color: #8D8D8D;
+  
+  }
+  .event-cards-container {
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    max-width: 950px;
+    width: 100%;
+  }
+  
+  .event-card {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 20px;
+    border-top: 1px solid black;
+    padding-top: 10px;
+  }
+  .event-date {
+    display: flex;
+    gap: 10px;
+  }
+  .date-day {
+    color:#fe6839;
+    font-family:"Syne",sans-serif;
+    font-size: 64px;
+    font-weight: 600;
+    line-height: normal;
+  }
+  
+  .date-month-year {
+    font-family: "Poppins",sans-serif;
+    font-size:  18px;
+    font-weight:400;
+    line-height: 30px;
+    width: 50px;
+  }
+  .event-info-title {
+      font-family: "Syne",sans-serif;
+      font-size: 40px;
+      font-weight: 600;
+      line-height: normal;
+    
+  }
+  .event-info-desc{
+    font-family:"Poppins",sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    opacity: 0.5;
+  }
+  .event-button {
+      margin: 10px 0;
+      font-size: 20px;
+      font-weight: 500;
+      font-family: "Poppins",sans-serif;
+      min-width: fit-content;
+      text-decoration: none;
+  
+      color:#282828;
+      border: 1px solid #282828;
+  
+      cursor: pointer;
+      width: fit-content;
+      padding: 10px 20px;
+      border-radius: 30px;
+      background-color: transparent;
+  }
+  
+  
+  @media(max-width: 1200px) {
+    .event-info-title {
+      font-size: var(--font-xxxl);
+    }
+  
+    .date-day {
+      font-size: 50px;
+    }
+  }
+  
+  @media (max-width: 992px) {
+    .event-info-title {
+      font-size: 24px;
+    }
+  
+    .date-day {
+      font-size: 36px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .events-schedule-container {
+      flex-direction: column;
+    }
+  
+    .event-cards-container {
+      gap: 40px;
+    }
+  
+    .event-card {
+      flex-direction: column;
+    }
+  
+    .date-day {
+      font-size:28px;
+    }
+  
+    .date-month-year {
+      font-size: 18px;
+      width: fit-content;
+    }
+  
+    .event-info{
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+  
+    .event-info-title {
+      font-size: 20px;
+    }
+  
+    .event-button {
+      font-size: 16px;
+      margin-left: auto;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .event-button{
+      width: 100%;
+      justify-content: center;
+    }
+  }
+  
+  /* Event Schedule Section End */
