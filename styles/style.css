@@ -701,7 +701,7 @@
     font-style: normal;
   }
   
-  .container {
+  .container__benefits {
     max-width: 1550px;
     margin: 50px auto;
     text-align: left;
@@ -744,13 +744,13 @@
   }
   
   @media (max-width: 1550px) {
-    .container {
+    .container__benefits {
       margin: 50px;
     }
   }
   
   @media (max-width: 992px) {
-    .container {
+    .container__benefits {
       padding: 10px 20px;
     }
   
