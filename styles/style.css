@@ -695,6 +695,94 @@
   }
 }
 
+.poppins-thin {
+    font-family: "Poppins", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+  }
+  
+  .container__benefits {
+    max-width: 1550px;
+    margin: 50px auto;
+    text-align: left;
+  }
+  
+  .benefits {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+  }
+  
+  .benefit-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    border-left: 2px solid #000;
+    padding-left: 15px;
+    max-width: 50%;
+  }
+  
+  .number {
+    font-size: 96px;
+    font-weight: bold;
+    color: #ff6b35;
+  }
+  
+  .benefits__container {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  
+  .benefit-item p {
+    line-height: 30px;
+    letter-spacing: 0%;
+    margin-top: 5px;
+    font-weight: 400;
+    font-size: 18px;
+    color: #666;
+  }
+  
+  @media (max-width: 1550px) {
+    .container__benefits {
+      margin: 50px;
+    }
+  }
+  
+  @media (max-width: 992px) {
+    .container__benefits {
+      padding: 10px 20px;
+    }
+  
+    .benefits {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+  
+    .benefits__container {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+    }
+  
+    .number {
+      font-size: clamp(24px, 10vw, 46px);
+    }
+  
+    .benefit-item {
+      max-width: 100%;
+    }
+  
+    .benefit-item h3 {
+      font-size: clamp(18px, 5vw, 26px);
+    }
+  
+    .benefit-item p {
+      font-size: clamp(16px, 4vw, 30px);
+    }
+  }
+
 .about__wrapper {
   width: 100%;
   position: relative;
