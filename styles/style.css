@@ -1,215 +1,272 @@
 * {
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
 }
- 
+
 .expert-coaching-section {
-    width: 100%;
-    background: linear-gradient(35%#E9E9E9 ,65% #ffff);
-  }
-.expert-coaching-container {
-    max-width: 90%;
-    margin: auto;
-    display: flex;
-    flex-direction: column;
-  }
-.expert-top-container {
-    max-width: 1700px;
-    display: flex;
-    justify-content: space-between;
-    margin-top: 30px;
-  
-  
-  }
+  position: relative;
+  width: 100%;
+  background: linear-gradient(to bottom, #E9E9E9 35%, white 35%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 20px;
+}
+.expert-coaching-section .expert-coaching-container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  max-width:1440px;
 
-.label-content {
-    display: flex;
-    gap: 10px;
-    color:#8D8D8D;
-    font-size: 20px;
-    font-weight: 500;
-    font-family: "Poppins",sans-serif;
-  }
+}
+.expert-coaching-section .expert-top-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
 
-  
-  .label-content img {
-      width: 12px;
-      height: 12px;
-      transform: rotate(-45deg); 
-      background-color: #8D8D8D; 
-      margin-top: 10px;
-    
-  }
-
-.top-text-content {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  
-  
-  }
-
-.top-text-content h2 {
-    width: 789px;
-    height: 108px;
-    font-family: 'Syne', sans-serif;
-    font-weight: 400;
-    font-size: 45px;
-    line-height: 100%;
-    letter-spacing: 0%;
+.expert-coaching-section .label-content {
+  display: flex;
+  gap: 10px;
+  color:#8D8D8D;
+  font-size: 20px;
+  font-weight: 500;
+  font-family: "Poppins",sans-serif;
 }
 
 
-.top-text-content p {
-    width: 789px;
-    height: 32px;
-    font-family: 'Poppins', sans-serif;
-    font-weight: 400;
-    font-size: 18px;
-    line-height: 30px;
-    letter-spacing: 0%;
-}
-.top-text-content button {
-    border: 1px solid #000000;
-    border-radius: 50px;
-    padding: 20px 19px 20px 25px;
-    color:#282828;
-    width: 190px;
-    height: 70px;
-    gap: 10px;
-    font-family: 'Poppins', sans-serif; 
-    font-weight: 500; 
-    font-size: 20px; 
-    cursor: pointer;
-  }
-  
-  
-  .green-box3 {
-    width: 1px;
-   background-color: #282828;
-    height: 200px;
+.expert-coaching-section .label-content img {
+    width: 12px;
+    height: 12px;
+    transform: rotate(-45deg); 
+    background-color: #8D8D8D; 
     margin-top: 10px;
-  }
+  
+}
+
+.expert-coaching-section .top-text-content {
+ display: flex;
+ flex-direction: column;
+ gap: 30px;
+
+}
+
+.expert-coaching-section .top-text-content h2 {
+  max-width: 700px;
+  font-family: 'Syne', sans-serif;
+  font-weight: 600;
+  font-size: 45px;
+  line-height: normal;
+}
+
+.expert-coaching-section .top-text-content p {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 30px;
+}
+.expert-coaching-section .top-text-content button {
+  border: 1px solid #000000;
+  border-radius: 50px;
+  padding: 20px 19px;
+  color:#282828;
+  font-family: 'Poppins', sans-serif; 
+  font-weight: 500; 
+  font-size: 20px; 
+  cursor: pointer;
+  background-color: transparent;
+  width: fit-content;
+}
+
+
+.expert-coaching-section .green-box3 {
+  width: 1px;
+ background-color: #282828;
+  height: 200px;
+  margin-top: 10px;
+}
+
+.expert-coaching-section .yellow-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  
+}
+.expert-coaching-section .yellow-text {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 350px;
+}
+
+.expert-coaching-section .yellow-text .line {
+  width: 100%;
+  height: 1px;
+  background-color: #282828;
+}
+.expert-coaching-section .icon-text {
+  display: flex;
+  gap: 32px;
+}
+.expert-coaching-section .icon-text p {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.expert-coaching-section .yellow-image {
+    max-width: 1000px;
+    width: 70%;
+    height: auto;
+    object-fit: contain;
+}
+
+.expert-coaching-section .purple-container {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: flex-end;
+}
+
+.expert-coaching-section .cards-wrapper {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between; 
+}
+
+.expert-coaching-section .card {
+  width: 100%;
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.expert-coaching-section .card img {
+  width: 80px;
+  height: 80px;
+  margin-right: 15px;
+}
+.expert-coaching-section .card-text {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.expert-coaching-section .card h3 {
+  font-family: 'Syne', sans-serif;
+  font-weight: 600;
+  font-size: 30px;
+  line-height: 100%;
+}
+
+.expert-coaching-section .card p {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 30px;
+}
 
 
 
-  
-
-  .yellow-container {
-    display: flex; /* Flexbox kullanarak öğeleri yatayda hizala */
-    gap: 20px; /* Öğeler arasına boşluk bırak */
-    align-items: flex-start; /* Öğeleri üstten hizala */
-    justify-content: space-between; /* Öğeler arasında eşit boşluk bırak */
-    
-  }
- 
-  .line {
-    width: 473px;
-    height: 1.5px;
-    background-color: #282828;
-    display: block;
-    margin: 10px 0;
-  }
-  
-  /* Icon ve paragrafı yan yana hizalamak */
-  .icon-text {
-    display: flex;
-    gap: 10px;
-    align-items: flex-start;
-    margin-top: 15px;
+@media screen and (max-width: 1024px) {
+  .expert-coaching-section .expert-coaching-section {
+      padding: 60px 15px;
   }
 
-  
-  
-  /* Paragraf için stiller */
-  .icon-text p {
-
-    width: 410px;
-    height: 90px;
-    font-family: 'Poppins', sans-serif;
-    font-weight: 400;
-    font-size: 20px;
-    line-height: 30px;
-    letter-spacing: 0%;
-    margin-top:0px;
-  }
-  
-
-  .yellow-image img {
-    
-      width: 800px;
-      height: 400px;
-  
+  .expert-coaching-section .expert-top-container {
+      flex-direction: column;
   }
 
+  .expert-coaching-section .top-text-content h2 {
+      font-size: 32px;
+  }
 
+  .expert-coaching-section .top-text-content p {
+      font-size: 16px;
+  }
 
+  .expert-coaching-section .green-box3 {
+      display: none; 
+  }
 
+  .expert-coaching-section .yellow-container {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+  }
 
-  /* Purple Container */
-/* Purple Container */
-.purple-container {
-    padding: 40px;
-    display: flex;
-    flex-direction: column; /* Kartları alt alta düzenliyoruz */
-    gap: 20px; /* Kartlar arasında boşluk */
-    max-width: 1200px;
-    margin: 0 auto;
+  .expert-coaching-section .yellow-text {
+      max-width: 100%;
   }
-  
-  /* Cards Wrapper for Each Row */
-  .cards-wrapper {
-    display: flex;
-    gap: 20px; /* Kartlar arasındaki boşluk */
-    justify-content: space-between; /* Kartlar arasındaki boşlukları eşit şekilde paylaştır */
+
+  .expert-coaching-section .yellow-image {
+      width: 90%;
   }
-  
-  /* Card */
-  .card {
-    width: 100%; /* Kartın genişliği %100 olacak şekilde ayarlandı */
-    display: flex;
-    flex-direction: row; /* Görseli ve metni yan yana hizala */
-    gap: 15px; /* Görsel ile metin arasında boşluk */
-    background-color: #f9f9f9; /* Arka plan rengi */
-    padding: 20px;
-    border-radius: 8px; /* Köşeleri yuvarlat */
-    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Hafif gölge */
+
+  .expert-coaching-section .purple-container {
+      align-items: center;
+      padding: 20px;
   }
-  
-  /* Card Image */
-  .card img {
-    width: 80px;
-    height: 80px;
-    margin-right: 15px;
+
+  .expert-coaching-section .cards-wrapper {
+      flex-direction: column;
+      align-items: center;
   }
-  
-  /* Card Content (Başlık ve Paragraf) */
-  .card div {
-    display: flex;
-    flex-direction: column; /* Başlık ve paragrafı alt alta hizala */
-    justify-content: center; /* Yatayda ortala */
-    gap: 10px; /* Başlık ve paragraf arasında boşluk */
+
+  .expert-coaching-section .card {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
   }
-  
-  /* Card Heading (Başlık) */
-  .card h3 {
-    width: 243px;
-    height: 36px;
-    font-family: 'Syne', sans-serif;
-    font-weight: 600;
-    font-size: 30px;
-    line-height: 100%;
-    letter-spacing: 0%;
+
+  .expert-coaching-section .card img {
+      width: 60px;
+      height: 60px;
+      margin: 0 auto;
   }
-  
-  /* Card Paragraph */
-  .card p {
-    width: 342px;
-    height: 90px;
-    font-family: 'Poppins', sans-serif;
-    font-weight: 400;
-    font-size: 18px;
-    line-height: 30px;
-    letter-spacing: 0%;
+}
+
+@media (max-width: 768px) {
+  .expert-coaching-section .expert-coaching-container {
+      gap: 40px; 
   }
+
+  .expert-coaching-section .top-text-content h2 {
+      font-size: 28px;
+  }
+
+  .expert-coaching-section .top-text-content p {
+      font-size: 14px;
+      line-height: 24px;
+  }
+
+  .expert-coaching-section .top-text-content button {
+      font-size: 16px;
+      padding: 15px 16px;
+  }
+
+  .expert-coaching-section .icon-text {
+      gap: 16px;
+  }
+
+  .expert-coaching-section .icon-text p {
+      font-size: 16px;
+  }
+
+  .expert-coaching-section .yellow-image {
+      width: 100%;
+  }
+
+  .expert-coaching-section .card h3 {
+      font-size: 24px;
+  }
+
+  .expert-coaching-section .card p {
+      font-size: 16px;
+      line-height: 26px;
+  }
+}
