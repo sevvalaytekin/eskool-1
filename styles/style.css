@@ -852,6 +852,7 @@
 }
 
 .about__wrapper .container .text__content .top__content .main__title {
+
   font-family: "Syne", sans-serif;
   font-weight: 600;
   font-size: 45px;
@@ -882,7 +883,7 @@
   margin-top: 60px;
 }
 
-.card {
+.about__wrapper .card {
   position: relative;
   width: 100%;
   max-width: 424px;
@@ -1102,6 +1103,273 @@
   }
 }
 
+
+.expert-coaching-section {
+  position: relative;
+  width: 100%;
+  background: linear-gradient(to bottom, #E9E9E9 35%, white 35%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 20px;
+}
+.expert-coaching-section .expert-coaching-container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  max-width:1440px;
+
+}
+.expert-coaching-section .expert-top-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.expert-coaching-section .label-content {
+  display: flex;
+  gap: 10px;
+  color:#8D8D8D;
+  font-size: 20px;
+  font-weight: 500;
+  font-family: "Poppins",sans-serif;
+}
+
+
+.expert-coaching-section .label-content img {
+    width: 12px;
+    height: 12px;
+    transform: rotate(-45deg); 
+    background-color: #8D8D8D; 
+    margin-top: 10px;
+  
+}
+
+.expert-coaching-section .top-text-content {
+ display: flex;
+ flex-direction: column;
+ gap: 30px;
+
+}
+
+.expert-coaching-section .top-text-content h2 {
+  max-width: 700px;
+  font-family: 'Syne', sans-serif;
+  font-weight: 600;
+  font-size: 45px;
+  line-height: normal;
+}
+
+.expert-coaching-section .top-text-content p {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 30px;
+}
+.expert-coaching-section .top-text-content button {
+  border: 1px solid #000000;
+  border-radius: 50px;
+  padding: 20px 19px;
+  color:#282828;
+  font-family: 'Poppins', sans-serif; 
+  font-weight: 500; 
+  font-size: 20px; 
+  cursor: pointer;
+  background-color: transparent;
+  width: fit-content;
+}
+
+
+.expert-coaching-section .green-box3 {
+  width: 1px;
+ background-color: #282828;
+  height: 200px;
+  margin-top: 10px;
+}
+
+.expert-coaching-section .yellow-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  
+}
+.expert-coaching-section .yellow-text {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 350px;
+}
+
+.expert-coaching-section .yellow-text .line {
+  width: 100%;
+  height: 1px;
+  background-color: #282828;
+}
+.expert-coaching-section .icon-text {
+  display: flex;
+  gap: 32px;
+}
+.expert-coaching-section .icon-text p {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.expert-coaching-section .yellow-image {
+    max-width: 1000px;
+    width: 70%;
+    height: auto;
+    object-fit: contain;
+}
+
+.expert-coaching-section .purple-container {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: flex-end;
+}
+
+.expert-coaching-section .cards-wrapper {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between; 
+}
+
+.expert-coaching-section .card {
+  width: 100%;
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.expert-coaching-section .card img {
+  width: 80px;
+  height: 80px;
+  margin-right: 15px;
+}
+.expert-coaching-section .card-text {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.expert-coaching-section .card h3 {
+  font-family: 'Syne', sans-serif;
+  font-weight: 600;
+  font-size: 30px;
+  line-height: 100%;
+}
+
+.expert-coaching-section .card p {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 30px;
+}
+
+
+
+@media screen and (max-width: 1024px) {
+  .expert-coaching-section .expert-coaching-section {
+      padding: 60px 15px;
+  }
+
+  .expert-coaching-section .expert-top-container {
+      flex-direction: column;
+  }
+
+  .expert-coaching-section .top-text-content h2 {
+      font-size: 32px;
+  }
+
+  .expert-coaching-section .top-text-content p {
+      font-size: 16px;
+  }
+
+  .expert-coaching-section .green-box3 {
+      display: none; 
+  }
+
+  .expert-coaching-section .yellow-container {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+  }
+
+  .expert-coaching-section .yellow-text {
+      max-width: 100%;
+  }
+
+  .expert-coaching-section .yellow-image {
+      width: 90%;
+  }
+
+  .expert-coaching-section .purple-container {
+      align-items: center;
+      padding: 20px;
+  }
+
+  .expert-coaching-section .cards-wrapper {
+      flex-direction: column;
+      align-items: center;
+  }
+
+  .expert-coaching-section .card {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+  }
+
+  .expert-coaching-section .card img {
+      width: 60px;
+      height: 60px;
+      margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .expert-coaching-section  {
+      background: white; 
+  }
+
+  .expert-coaching-section .top-text-content h2 {
+      font-size: 28px;
+  }
+
+  .expert-coaching-section .top-text-content p {
+      font-size: 14px;
+      line-height: 24px;
+  }
+
+  .expert-coaching-section .top-text-content button {
+      font-size: 16px;
+      padding: 15px 16px;
+  }
+
+  .expert-coaching-section .icon-text {
+      gap: 16px;
+  }
+
+  .expert-coaching-section .icon-text p {
+      font-size: 16px;
+  }
+
+  .expert-coaching-section .yellow-image {
+      width: 100%;
+  }
+
+  .expert-coaching-section .card h3 {
+      font-size: 24px;
+  }
+
+  .expert-coaching-section .card p {
+      font-size: 16px;
+      line-height: 26px;
+  }
+}
 /* Event Schedule Section Start */
 .events-schedule-section {
     padding: 90px 20px;
@@ -1371,3 +1639,96 @@
   }
   
   /* Event Schedule Section End */
+  .more-banner-section {
+    display: flex;
+    flex-direction: column;
+  }
+  .more-banner-section .container {
+    background-color: #fe6839;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 70px 120px;
+    gap: 10px;
+  }
+  
+  .more-banner-section .term {
+    gap: 58px;
+    display: flex;
+    align-items: flex-start;
+  }
+  .more-banner-section .term hr {
+    width: 202px;
+    height: 2px;
+    border: none;
+    background-color: #f9f9f9;
+  }
+  .more-banner-section .term h3 {
+    color: #f9f9f9;
+    font-weight: 600;
+    font-size: 45px;
+    line-height: 100%;
+    font-family: "Syne", sans-serif;
+  }
+  .more-banner-section .more-banner-image-container {
+    width: 100%;
+  }
+  .more-banner-section .more-banner-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    min-height: 200px;
+  }
+  .more-banner-section .btn {
+    width: 190px;
+    height: 70px;
+    border: 1px solid #f9f9f9;
+    border-radius: 50px;
+    background-color: #fe6839;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    font-size: 16px;
+    color: #f9f9f9;
+  }
+  .more-banner-section .btn span {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    color: #f9f9f9;
+   font-family: "Poppins",sans-serif;
+  }
+  
+  @media (max-width: 1200px) {
+    .more-banner-section .term {
+      flex-direction: column;
+      gap: 20px;
+    }
+    .more-banner-section .container {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 20px;
+    }
+  }
+  
+  @media (max-width: 992px) {
+    .more-banner-section .container {
+      padding: 60px 40px;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .more-banner-section .container {
+      padding: 30px 20px;
+    }
+    .more-banner-section .btn {
+      width: 100%;
+      height: auto;
+    }
+    .more-banner-section .term h3 {
+      font-size: 30px;
+    }
+  }
