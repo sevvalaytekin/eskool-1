@@ -852,6 +852,7 @@
 }
 
 .about__wrapper .container .text__content .top__content .main__title {
+
   font-family: "Syne", sans-serif;
   font-weight: 600;
   font-size: 45px;
@@ -882,7 +883,7 @@
   margin-top: 60px;
 }
 
-.card {
+.about__wrapper .card {
   position: relative;
   width: 100%;
   max-width: 424px;
@@ -1330,8 +1331,8 @@
 }
 
 @media (max-width: 768px) {
-  .expert-coaching-section .expert-coaching-container {
-      gap: 40px; 
+  .expert-coaching-section  {
+      background: white; 
   }
 
   .expert-coaching-section .top-text-content h2 {
@@ -1368,6 +1369,7 @@
       font-size: 16px;
       line-height: 26px;
   }
+}
 /* Event Schedule Section Start */
 .events-schedule-section {
     padding: 90px 20px;
