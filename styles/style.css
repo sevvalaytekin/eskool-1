@@ -1258,5 +1258,116 @@
       
     }
   }
+
+  .footer {
+    color: white;
+    width: 100%;
+    background-color: #282828;
+    padding: 40px 80px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .footer .poppins-thin {
+    font-family: "Poppins", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+  }
+  
+  .footer .divider {
+    height: 1px;
+    background-color: #fff;
+    margin-bottom: 10px;
+  }
+  .footer.footer-section {
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  }
+  .footer .footer-section h2 {
+  font-family: "Syne",sans-serif;
+  color: #F9F9F9;
+  font-size: 32px;
+  font-weight: 600;
+  }
+  .footer .footer-section li {
+  font-family: "Poppins",sans-serif;
+  color: #808080;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 35px;
+  letter-spacing: 0%;
+  
+  }
+  .footer .container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .footer .logo img {
+    max-width: 180px;
+  }
+  
+  .footer .footer-content {
+    display: flex;
+    flex-grow: 1;
+    text-align: left;
+    flex-wrap: wrap;
+    gap: 80px;
+  }
+  
+  
+  .footer .footer-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: auto;
+    flex-wrap: wrap;
+  } 
+  
+  .footer .logo-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .footer .logo-section img {
+    width: 50px;
+  }
+  
+  .footer .footer-section ul li {
+    margin-bottom: 5px;
+    cursor: pointer;
+  }
+  
+  .footer .footer-section ul li:hover {
+    color: #ff6b35;
+  }
+  @media (max-width: 1250px) {
+  .footer {
+    flex-direction: column;
+    gap: 50px;
+  }
+  }
+  /* Responsive */
+  @media (max-width: 768px) {
+    .footer .container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+  
+    .footer .footer-content {
+        flex-direction: column;
+        align-items: center;
+    }
+  
+    .footer .footer-section {
+        text-align: center;
+    }
+  }
   
   /* Event Schedule Section End */
